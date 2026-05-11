@@ -1,9 +1,12 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
+import Header from '../../components/Header/Header';
+import Footer from '../../components/Footer/Footer';
 
 const Home = () =>{
   return (
     <div>
+      <Header />
       <h1>Página Inicial</h1>
       <nav>
         <ul>
@@ -15,6 +18,8 @@ const Home = () =>{
           </li>
         </ul>
       </nav>
+      <Footer />
+        
     </div>
   );
 }
